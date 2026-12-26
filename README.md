@@ -22,6 +22,8 @@ Instead of dropping all incomplete rows, missing data was recovered logically:
 - **Time Trends:** Full-year revenue peaked in **2024 ($524,881.00)**. **2025 ($25,548.50)** is partial (January 2025 only) and excluded from the monthly trend chart. **Friday** is the highest-grossing day (**$232,786.00**), while **Monday** is the lowest (**$213,090.50**).
 - **Payment & Discounts:** Payment methods are evenly split across both channels (Cash slightly ahead). Discounted orders show nearly identical AOV (**$130.49**) and average quantity (**5.53**) compared to non-discounted orders (**$129.95**, **5.58**).
 
+📄 **[Read the full Project Report (PDF)](reports/retail_store_sales_report.pdf)**
+
 ## How to Run
 ```bash
 pip install -r requirements.txt
